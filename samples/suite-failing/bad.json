@@ -1,0 +1,33 @@
+[
+    {
+        "name": "made-up wrong expected value",
+        "raw": ["1"],
+        "header_type": "item",
+        "expected": [2, []]
+    },
+    {
+        "name": "made-up must_fail that parses",
+        "raw": ["?1"],
+        "header_type": "item",
+        "must_fail": true
+    },
+    {
+        "name": "made-up name with \u00fc and a\nnewline",
+        "raw": ["?2"],
+        "header_type": "item",
+        "expected": [true, []]
+    },
+    {
+        "name": "made-up can_fail case",
+        "raw": ["?2"],
+        "header_type": "item",
+        "can_fail": true,
+        "expected": [true, []]
+    },
+    {
+        "name": "made-up passing case",
+        "raw": ["@0"],
+        "header_type": "item",
+        "expected": [{"__type": "date", "value": 0}, []]
+    }
+]

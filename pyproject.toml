@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sf-field-check"
+version = "0.1.0"
+description = "Offline RFC 9651 Structured Field Values parser, canonical serializer and header linter that passes the HTTP WG suite."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["http", "structured-fields", "rfc9651", "headers", "parser", "linter", "cli"]
+
+[project.scripts]
+sf-field-check = "sf_field_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/sf-field-check"
+Issues = "https://github.com/bde-labs/sf-field-check/issues"
+
+[tool.setuptools]
+packages = ["sf_field_check"]
