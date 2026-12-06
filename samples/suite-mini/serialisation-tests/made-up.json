@@ -1,0 +1,26 @@
+[
+    {
+        "name": "made-up tie rounds to even",
+        "header_type": "item",
+        "expected": [0.1235, []],
+        "canonical": ["0.124"]
+    },
+    {
+        "name": "made-up tie stays even",
+        "header_type": "item",
+        "expected": [-7.0045, []],
+        "canonical": ["-7.004"]
+    },
+    {
+        "name": "made-up token with a space",
+        "header_type": "item",
+        "expected": [{"__type": "token", "value": "a b"}, []],
+        "must_fail": true
+    },
+    {
+        "name": "made-up empty dictionary",
+        "header_type": "dictionary",
+        "expected": [],
+        "canonical": []
+    }
+]

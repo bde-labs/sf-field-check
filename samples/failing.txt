@@ -1,0 +1,7 @@
+# Made-up header lines for samples/fields.json. No line comes from a real service.
+Priority: u=3, i, u=5
+Example-List: 1.50, "ok"
+Example-Date: @1659578233, @0
+Example-When: @1659578233.5
+X-Unlisted: anything
+this line has no colon

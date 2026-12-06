@@ -1,0 +1,8 @@
+[
+    {
+        "name": "made-up wrong canonical",
+        "header_type": "item",
+        "expected": [0.0025, []],
+        "canonical": ["0.003"]
+    }
+]

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t . -v
+if [ -n "${SF_SUITE_DIR:-}" ]; then
+  python3 -B -m sf_field_check suite "$SF_SUITE_DIR"
+else
+  echo "suite not present, skipped"
+fi
