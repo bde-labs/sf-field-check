@@ -1,0 +1,43 @@
+[
+    {
+        "name": "made-up dictionary with a repeated key",
+        "raw": ["x=1, y=?0, x=(2 3)"],
+        "header_type": "dictionary",
+        "expected": [["x", [[[2, []], [3, []]], []]], ["y", [false, []]]],
+        "canonical": ["x=(2 3), y=?0"]
+    },
+    {
+        "name": "made-up list on two lines",
+        "raw": ["text/plain;q=0.250", "\"two words\""],
+        "header_type": "list",
+        "expected": [[{"__type": "token", "value": "text/plain"}, [["q", 0.25]]], ["two words", []]],
+        "canonical": ["text/plain;q=0.25, \"two words\""]
+    },
+    {
+        "name": "made-up date",
+        "raw": ["@86400"],
+        "header_type": "item",
+        "expected": [{"__type": "date", "value": 86400}, []]
+    },
+    {
+        "name": "made-up sixteen digit integer",
+        "raw": ["1000000000000000"],
+        "header_type": "item",
+        "must_fail": true
+    },
+    {
+        "name": "made-up empty list",
+        "raw": [""],
+        "header_type": "list",
+        "expected": [],
+        "canonical": []
+    },
+    {
+        "name": "made-up missing padding",
+        "raw": [":AAE:"],
+        "header_type": "item",
+        "can_fail": true,
+        "expected": [{"__type": "binary", "value": "AAAQ===="}, []],
+        "canonical": [":AAE=:"]
+    }
+]

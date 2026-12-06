@@ -1,0 +1,6 @@
+{
+  "Priority": {"type": "dictionary", "items": ["integer", "boolean"]},
+  "Example-List": {"type": "list", "items": ["token", "string"]},
+  "Example-Date": {"type": "item", "items": ["date"]},
+  "Example-When": {"type": "item"}
+}
